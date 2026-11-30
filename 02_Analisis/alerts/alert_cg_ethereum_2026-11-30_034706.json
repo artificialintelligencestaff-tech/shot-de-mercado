@@ -1,0 +1,84 @@
+{
+  "key": "cg:ethereum",
+  "group": "h",
+  "group_rule": "1: blue chip",
+  "scoring_version": "mc-h-0.3",
+  "score": 62,
+  "confidence": 1.0,
+  "reasons": [
+    "Retorno 24 h / σ GARCH: +1.73% / σ 2.72% = z +0.63 → s=+0.32 (w 30)",
+    "Bollinger(20,2) con squeeze: ancho en percentil 0.83 · precio dentro de bandas → s=+0.00 (w 20)",
+    "Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia]: +11.0% anualizado → s=+0.00 (w 20)",
+    "Fear & Greed (contrarian en extremos): 19 → s=+1.00 (w 15)",
+    "Tendencia (MA20 ± ATR14): precio 1,672.13 · MA20 1,761.76 · ATR 99.61 → s=+0.00 (w 15)",
+    "Energía M = 1: DVOL (Deribit) sin colectar"
+  ],
+  "components": [
+    {
+      "name": "Retorno 24 h / σ GARCH",
+      "s": 0.3157,
+      "w": 30,
+      "value": "+1.73% / σ 2.72% = z +0.63",
+      "source": "Binance klines + CoinGecko"
+    },
+    {
+      "name": "Bollinger(20,2) con squeeze",
+      "s": 0,
+      "w": 20,
+      "value": "ancho en percentil 0.83 · precio dentro de bandas",
+      "source": "Binance klines"
+    },
+    {
+      "name": "Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia]",
+      "s": 0,
+      "w": 20,
+      "value": "+11.0% anualizado",
+      "source": "Hyperliquid"
+    },
+    {
+      "name": "Fear & Greed (contrarian en extremos)",
+      "s": 1.0,
+      "w": 15,
+      "value": "19",
+      "source": "alternative.me"
+    },
+    {
+      "name": "Tendencia (MA20 ± ATR14)",
+      "s": 0,
+      "w": 15,
+      "value": "precio 1,672.13 · MA20 1,761.76 · ATR 99.61",
+      "source": "Binance klines"
+    }
+  ],
+  "event": "tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1))",
+  "threshold": 56,
+  "emittable": true,
+  "status_reason": "emitible",
+  "extra": {
+    "garch": {
+      "alpha": 0.1,
+      "beta": 0.7,
+      "omega": 0.000199,
+      "sigma_long": 0.031576,
+      "sigma_last": 0.027706,
+      "sigma_next": 0.027195,
+      "loglik": 1090.408954,
+      "n": 365
+    },
+    "barrier_pct": 7.692
+  },
+  "symbol": "ETH",
+  "name": "Ethereum",
+  "chain": "ethereum",
+  "cg_id": "ethereum",
+  "address": null,
+  "price_usd": 1672.13,
+  "mcap_usd": 204416639933.0,
+  "volume_24h_usd": 8897638889.0,
+  "liquidity_usd": null,
+  "change_24h": 1.73168,
+  "change_7d": -3.8327,
+  "pool_address": null,
+  "pool_created_at": null,
+  "category": "layer-1"
+}

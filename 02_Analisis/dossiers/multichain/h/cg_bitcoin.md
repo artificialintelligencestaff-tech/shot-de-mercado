@@ -1,6 +1,6 @@
 # Bitcoin (BTC) — dossier multi-chain
-🎴 Grupo h (1: blue chip) · chain bitcoin · precio $60,961 · mcap $1,226,530,130,395
-Detectado 22/11/2026 12:06 UTC · score 64 (scoring mc-h-0.3, cobertura 1.00)
+🎴 Grupo h (1: blue chip) · chain bitcoin · precio $60,480 · mcap $1,216,536,858,053
+Detectado 30/11/2026 03:47 UTC · score 66 (scoring mc-h-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | bitcoin |
 | Categoría | layer-1 |
-| Volumen 24 h | $38,442,389,969 |
-| Cambio 24 h / 7 d | 5.24256% / -6.0402% |
+| Volumen 24 h | $25,159,965,234 |
+| Cambio 24 h / 7 d | 2.00721% / -2.2205% |
 
 ## 🔬 Método
 - Evento medido: tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1)).
@@ -35,18 +35,18 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Retorno 24 h / σ GARCH | +5.24% / σ 2.77% = z +1.85 | +0.92 | 30 | Binance klines + CoinGecko |
-| Bollinger(20,2) con squeeze | ancho en percentil 0.95 · precio dentro de bandas | +0.00 | 20 | Binance klines |
+| Retorno 24 h / σ GARCH | +2.01% / σ 1.84% = z +1.08 | +0.54 | 30 | Binance klines + CoinGecko |
+| Bollinger(20,2) con squeeze | ancho en percentil 0.87 · precio dentro de bandas | +0.00 | 20 | Binance klines |
 | Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | +11.0% anualizado | +0.00 | 20 | Hyperliquid |
-| Fear & Greed (contrarian en extremos) | 11 | +1.00 | 15 | alternative.me |
-| Tendencia (MA20 ± ATR14) | precio 60,961.00 · MA20 69,403.85 · ATR 3,241.42 | -1.00 | 15 | Binance klines |
+| Fear & Greed (contrarian en extremos) | 19 | +1.00 | 15 | alternative.me |
+| Tendencia (MA20 ± ATR14) | precio 60,480.00 · MA20 63,027.07 · ATR 3,020.54 | +0.00 | 15 | Binance klines |
 
-- GARCH(1,1): α=0.16, β=0.7, σ próximo día 2.77% · barreras ±2σ₄₈ = ±7.83%
+- GARCH(1,1): α=0.16, β=0.7, σ próximo día 1.84% · barreras ±2σ₄₈ = ±5.21%
 
-**Total: 64** (umbral 56, cobertura 1.00)
+**Total: 66** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/11/2026 12:06 UTC.
+- < 48 h desde 30/11/2026 03:47 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
