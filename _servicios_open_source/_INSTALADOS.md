@@ -24,7 +24,5 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-04 `rss` atraso repetido en 24 h — última corrida: 2026-12-03 13:56 UTC
-- [P] 2026-12-04 `telegram` atraso repetido en 24 h — última corrida: 2026-12-03 20:30 UTC
-- [P] 2026-12-04 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-03 13:56 UTC
+- Sin problemas abiertos.
 <!-- /AUTO:repair -->
