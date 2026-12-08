@@ -24,5 +24,7 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- Sin problemas abiertos.
+- [P] 2026-12-08 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-07 09:02 UTC
+- [P] 2026-12-08 `rss` atraso repetido en 24 h — última corrida: 2026-12-08 03:41 UTC
+- [P] 2026-12-08 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-08 03:41 UTC
 <!-- /AUTO:repair -->
