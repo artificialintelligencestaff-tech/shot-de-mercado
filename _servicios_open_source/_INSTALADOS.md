@@ -24,5 +24,9 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-12 `telegram` atraso repetido en 24 h — última corrida: 2026-12-11 11:17 UTC
+- [P] 2026-12-12 `rss` atraso repetido en 24 h — última corrida: 2026-12-12 03:49 UTC
+- [P] 2026-12-12 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-12 03:49 UTC
+- [P] 2026-12-12 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mert: 500 x5
+- [P] 2026-12-12 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x6
+- [P] 2026-12-12 `x_influencers` fuente caída 24 h (P-13: reemplazar) — tayvano_: 500 x5
 <!-- /AUTO:repair -->
