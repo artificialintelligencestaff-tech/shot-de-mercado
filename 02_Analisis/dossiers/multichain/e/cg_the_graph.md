@@ -1,6 +1,6 @@
 # The Graph (GRT) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.02390541 · mcap $261,683,886
-Detectado 19/10/2026 02:59 UTC · score 57 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.01409666 · mcap $154,236,102
+Detectado 14/12/2026 11:04 UTC · score 67 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $8,854,256 |
-| Cambio 24 h / 7 d | -0.98627% / -14.6563% |
+| Volumen 24 h | $3,008,588 |
+| Cambio 24 h / 7 d | -1.98124% / -6.3252% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 1.26 | +0.46 | 30 | DefiLlama overview/fees |
+| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 1.86 | +1.00 | 30 | DefiLlama overview/fees |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.06 | -0.05 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | -0.21 pp | -0.04 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | -1.90 pp | -0.10 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +0.00 pp | +0.00 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | -3.06 pp | -0.15 | 15 | CoinGecko |
 
-**Total: 57** (umbral 56, cobertura 0.80)
+**Total: 67** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 19/10/2026 02:59 UTC.
+- < 48 h desde 14/12/2026 11:04 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
