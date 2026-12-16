@@ -1,6 +1,6 @@
 # Zebec Network (ZBCN) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.0017386 · mcap $173,858,077
-Detectado 16/11/2026 10:34 UTC · score 59 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.00150612 · mcap $150,613,673
+Detectado 16/12/2026 15:05 UTC · score 69 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $7,656,797 |
-| Cambio 24 h / 7 d | -2.89667% / 0.5636% |
+| Volumen 24 h | $10,987,504 |
+| Cambio 24 h / 7 d | 9.90223% / 12.9886% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0440 vs mediana 0.0371 | +0.15 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0730 vs mediana 0.0408 | +0.53 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.00 | +0.00 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | -0.01 pp | -0.00 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +13.79 pp | +0.69 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +0.14 pp | +0.03 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +18.36 pp | +0.92 | 15 | CoinGecko |
 
-**Total: 59** (umbral 56, cobertura 0.80)
+**Total: 69** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 16/11/2026 10:34 UTC.
+- < 48 h desde 16/12/2026 15:05 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
