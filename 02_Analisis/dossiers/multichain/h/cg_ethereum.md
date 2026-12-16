@@ -1,6 +1,6 @@
 # Ethereum (ETH) — dossier multi-chain
-🎴 Grupo h (1: blue chip) · chain ethereum · precio $1,672.13 · mcap $204,416,639,933
-Detectado 30/11/2026 03:47 UTC · score 62 (scoring mc-h-0.3, cobertura 1.00)
+🎴 Grupo h (1: blue chip) · chain ethereum · precio $1,396.88 · mcap $170,842,799,722
+Detectado 16/12/2026 04:02 UTC · score 60 (scoring mc-h-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | ethereum |
 | Categoría | layer-1 |
-| Volumen 24 h | $8,897,638,889 |
-| Cambio 24 h / 7 d | 1.73168% / -3.8327% |
+| Volumen 24 h | $10,864,930,834 |
+| Cambio 24 h / 7 d | 1.26857% / -2.5356% |
 
 ## 🔬 Método
 - Evento medido: tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1)).
@@ -35,18 +35,18 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Retorno 24 h / σ GARCH | +1.73% / σ 2.72% = z +0.63 | +0.32 | 30 | Binance klines + CoinGecko |
+| Retorno 24 h / σ GARCH | +1.27% / σ 3.28% = z +0.38 | +0.19 | 30 | Binance klines + CoinGecko |
 | Bollinger(20,2) con squeeze | ancho en percentil 0.83 · precio dentro de bandas | +0.00 | 20 | Binance klines |
 | Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | +11.0% anualizado | +0.00 | 20 | Hyperliquid |
-| Fear & Greed (contrarian en extremos) | 19 | +1.00 | 15 | alternative.me |
-| Tendencia (MA20 ± ATR14) | precio 1,672.13 · MA20 1,761.76 · ATR 99.61 | +0.00 | 15 | Binance klines |
+| Fear & Greed (contrarian en extremos) | 6 | +1.00 | 15 | alternative.me |
+| Tendencia (MA20 ± ATR14) | precio 1,396.88 · MA20 1,505.26 · ATR 114.20 | +0.00 | 15 | Binance klines |
 
-- GARCH(1,1): α=0.1, β=0.7, σ próximo día 2.72% · barreras ±2σ₄₈ = ±7.69%
+- GARCH(1,1): α=0.1, β=0.7, σ próximo día 3.28% · barreras ±2σ₄₈ = ±9.27%
 
-**Total: 62** (umbral 56, cobertura 1.00)
+**Total: 60** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 30/11/2026 03:47 UTC.
+- < 48 h desde 16/12/2026 04:02 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
