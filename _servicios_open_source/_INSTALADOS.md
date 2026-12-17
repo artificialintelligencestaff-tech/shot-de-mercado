@@ -25,7 +25,6 @@
 ## Reparaciones escaladas (automático: bot_self_repair)
 
 - [P] 2026-12-13 `x_influencers` fuente caída 24 h (P-13: reemplazar) — toly: 404 x11
-- [P] 2026-12-16 `rss` atraso repetido en 24 h — última corrida: 2026-12-16 11:40 UTC
-- [P] 2026-12-16 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-16 14:51 UTC
-- [P] 2026-12-16 `telegram` atraso repetido en 24 h — última corrida: 2026-12-16 16:46 UTC
+- [P] 2026-12-16 `rss` atraso repetido en 24 h — última corrida: 2026-12-16 20:26 UTC
+- [P] 2026-12-16 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-16 22:36 UTC
 <!-- /AUTO:repair -->
