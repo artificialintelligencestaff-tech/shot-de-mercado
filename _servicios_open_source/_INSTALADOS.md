@@ -24,13 +24,13 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-13 `x_influencers` fuente caída 24 h (P-13: reemplazar) — toly: 500 x12
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 500 x6
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x6
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 500 x6
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x6
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rajgokal: 500 x6
-- [P] 2026-12-17 `rss` atraso repetido en 24 h — última corrida: 2026-12-17 10:13 UTC
-- [P] 2026-12-17 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-17 10:13 UTC
-- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x5
+- [P] 2026-12-13 `x_influencers` fuente caída 24 h (P-13: reemplazar) — toly: 500 x13
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 500 x7
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x7
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x7
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x7
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rajgokal: 404 x7
+- [P] 2026-12-17 `rss` atraso repetido en 24 h — última corrida: 2026-12-17 15:00 UTC
+- [P] 2026-12-17 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-17 16:02 UTC
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x6
 <!-- /AUTO:repair -->
