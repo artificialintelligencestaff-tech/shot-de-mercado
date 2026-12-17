@@ -25,10 +25,12 @@
 ## Reparaciones escaladas (automático: bot_self_repair)
 
 - [P] 2026-12-13 `x_influencers` fuente caída 24 h (P-13: reemplazar) — toly: 500 x12
-- [P] 2026-12-17 `telegram` atraso repetido en 24 h — última corrida: 2026-12-17 04:05 UTC
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 500 x6
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x6
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 500 x6
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x6
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rajgokal: 500 x6
+- [P] 2026-12-17 `rss` atraso repetido en 24 h — última corrida: 2026-12-17 10:13 UTC
+- [P] 2026-12-17 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-17 10:13 UTC
+- [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x5
 <!-- /AUTO:repair -->
