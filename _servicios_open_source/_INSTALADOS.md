@@ -14,11 +14,11 @@
 | `forums` | diseño | — | —/— |
 | `github` | diseño | — | —/— |
 | `rss` | atrasado | 16 | 11/11 |
-| `telegram` | atrasado | 0 | 15/15 |
+| `telegram` | ok | 1 | 15/15 |
 | `telegram_b` | sin_datos | — | —/— |
 | `web` | diseño | — | —/— |
 | `x` | diseño | — | —/— |
-| `x_influencers` | ok | 305 | 33/50 |
+| `x_influencers` | atrasado | 54 | 33/50 |
 <!-- /AUTO:sources -->
 
 <!-- AUTO:repair -->
