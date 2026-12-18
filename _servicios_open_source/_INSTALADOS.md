@@ -24,9 +24,10 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-18 `rss` atraso repetido en 24 h — última corrida: 2026-12-18 13:01 UTC
-- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ethena: 404 x5
-- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — gmx_io: 500 x5
-- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mert: 404 x5
-- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rendernetwork: 404 x5
+- [P] 2026-12-18 `rss` atraso repetido en 24 h — última corrida: 2026-12-18 15:43 UTC
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ethena: 404 x6
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — gmx_io: 404 x6
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mert: 500 x6
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rendernetwork: 404 x6
+- [P] 2026-12-18 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-18 16:45 UTC
 <!-- /AUTO:repair -->
