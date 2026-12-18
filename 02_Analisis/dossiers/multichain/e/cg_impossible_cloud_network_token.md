@@ -1,6 +1,6 @@
 # Impossible Cloud Network Token (ICNT) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.448165 · mcap $113,388,461
-Detectado 16/12/2026 15:05 UTC · score 66 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.523921 · mcap $132,751,850
+Detectado 18/12/2026 15:54 UTC · score 68 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $13,135,874 |
-| Cambio 24 h / 7 d | 1.30196% / 61.212% |
+| Volumen 24 h | $15,714,904 |
+| Cambio 24 h / 7 d | 23.03725% / 107.0069% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.1158 vs mediana 0.0408 | +0.95 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.1184 vs mediana 0.0396 | +1.00 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 2.77 | -0.93 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.14 pp | +0.03 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +66.58 pp | +1.00 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +1.02 pp | +0.20 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +109.71 pp | +1.00 | 15 | CoinGecko |
 
-**Total: 66** (umbral 56, cobertura 0.80)
+**Total: 68** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 16/12/2026 15:05 UTC.
+- < 48 h desde 18/12/2026 15:54 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
