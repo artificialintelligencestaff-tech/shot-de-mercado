@@ -30,7 +30,11 @@
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x7
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x7
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rajgokal: 404 x7
-- [P] 2026-12-17 `rss` atraso repetido en 24 h — última corrida: 2026-12-17 15:00 UTC
-- [P] 2026-12-17 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-17 16:02 UTC
+- [P] 2026-12-17 `rss` atraso repetido en 24 h — última corrida: 2026-12-17 19:41 UTC
+- [P] 2026-12-17 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-17 20:32 UTC
 - [P] 2026-12-17 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x6
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binance: 404 x5
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bybit_official: 500 x5
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 404 x5
+- [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 404 x5
 <!-- /AUTO:repair -->
