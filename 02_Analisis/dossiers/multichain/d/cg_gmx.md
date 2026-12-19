@@ -1,6 +1,6 @@
 # GMX (GMX) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $8.19 · mcap $87,417,415
-Detectado 23/10/2026 17:29 UTC · score 56 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $7.26 · mcap $78,059,236
+Detectado 19/12/2026 15:15 UTC · score 56 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $3,252,923 |
-| Cambio 24 h / 7 d | 8.81863% / -7.6157% |
+| Volumen 24 h | $2,231,660 |
+| Cambio 24 h / 7 d | 8.28541% / 1.7062% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -36,14 +36,14 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
 | Funding (contrarian en extremos) | +11.0% anualizado | +0.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | -0.003 log | -0.01 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | -0.030% | -0.03 | 20 | Hyperliquid |
-| Momentum 24 h | +8.82% | +0.44 | 30 | CoinGecko |
+| Open interest que confirma (24 h) | -0.010 log | -0.02 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | +0.045% | +0.05 | 20 | Hyperliquid |
+| Momentum 24 h | +8.29% | +0.41 | 30 | CoinGecko |
 
 **Total: 56** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 23/10/2026 17:29 UTC.
+- < 48 h desde 19/12/2026 15:15 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
