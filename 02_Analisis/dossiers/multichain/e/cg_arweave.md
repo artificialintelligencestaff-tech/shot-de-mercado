@@ -1,6 +1,6 @@
 # Arweave (AR) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $2.32 · mcap $152,200,319
-Detectado 22/11/2026 19:03 UTC · score 57 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $2.18 · mcap $142,860,552
+Detectado 19/12/2026 19:14 UTC · score 73 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $7,581,563 |
-| Cambio 24 h / 7 d | 2.81762% / -8.8817% |
+| Volumen 24 h | $10,882,129 |
+| Cambio 24 h / 7 d | 12.46344% / 12.1213% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0498 vs mediana 0.0291 | +0.49 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0762 vs mediana 0.0343 | +0.73 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.00 | +0.00 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.00 pp | +0.00 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | -5.63 pp | -0.28 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +1.88 pp | +0.38 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +12.02 pp | +0.60 | 15 | CoinGecko |
 
-**Total: 57** (umbral 56, cobertura 0.80)
+**Total: 73** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/11/2026 19:03 UTC.
+- < 48 h desde 19/12/2026 19:14 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
