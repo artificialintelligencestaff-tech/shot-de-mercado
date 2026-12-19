@@ -24,12 +24,11 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-18 `rss` atraso repetido en 24 h — última corrida: 2026-12-18 23:46 UTC
 - [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ethena: 404 x7
 - [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — gmx_io: 500 x7
 - [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mert: 500 x7
 - [P] 2026-12-18 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rendernetwork: 404 x7
-- [P] 2026-12-19 `telegram` atraso repetido en 24 h — última corrida: 2026-12-19 00:11 UTC
+- [P] 2026-12-19 `telegram` atraso repetido en 24 h — última corrida: 2026-12-19 11:15 UTC
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bitget: 500 x6
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — dydxfoundation: 500 x6
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — legiondotcc: 500 x6
@@ -39,4 +38,6 @@
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — muststopmurad: 500 x6
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solana: 404 x6
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — wublockchain: 500 x6
+- [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cobie: 404 x5
+- [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solbigbrain: 404 x5
 <!-- /AUTO:repair -->
