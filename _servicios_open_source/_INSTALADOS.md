@@ -38,7 +38,29 @@
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — wublockchain: 500 x8
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cobie: 500 x7
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solbigbrain: 500 x7
-- [P] 2026-12-19 `rss` atraso repetido en 24 h — última corrida: 2026-12-20 01:16 UTC
-- [P] 2026-12-19 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 8 corridas sin ítems
+- [P] 2026-12-19 `rss` atraso repetido en 24 h — última corrida: 2026-12-20 06:40 UTC
+- [P] 2026-12-19 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 9 corridas sin ítems
 - [P] 2026-12-19 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-18 18:50 UTC
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binance: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — blknoiz06: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — centrifuge: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — defiignas: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — helium: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — jupiterexchange: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — onchainlens: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ondo: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — peckshieldalert: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — rewkang: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — route2fi: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solanafloor: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — tayvano_: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — thedefiedge: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 500 x5
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — zachxbt: 500 x5
 <!-- /AUTO:repair -->
