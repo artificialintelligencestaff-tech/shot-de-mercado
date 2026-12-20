@@ -38,8 +38,6 @@
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — wublockchain: 500 x9
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cobie: 500 x8
 - [P] 2026-12-19 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solbigbrain: 404 x8
-- [P] 2026-12-19 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 10 corridas sin ítems
-- [P] 2026-12-19 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-18 18:50 UTC
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 500 x6
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binance: 500 x6
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 404 x6
@@ -62,4 +60,6 @@
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — thedefiedge: 404 x6
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 404 x6
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — zachxbt: 404 x6
+- [P] 2026-12-20 `rss` atraso repetido en 24 h — última corrida: 2026-12-20 17:41 UTC
+- [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — maplefinance: 404 x5
 <!-- /AUTO:repair -->
