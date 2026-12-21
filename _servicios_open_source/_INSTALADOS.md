@@ -52,6 +52,7 @@
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — thedefiedge: 500 x7
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 500 x7
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — zachxbt: 500 x7
-- [P] 2026-12-20 `rss` atraso repetido en 24 h — última corrida: 2026-12-20 20:46 UTC
+- [P] 2026-12-20 `rss` atraso repetido en 24 h — última corrida: 2026-12-21 00:20 UTC
 - [P] 2026-12-20 `x_influencers` fuente caída 24 h (P-13: reemplazar) — maplefinance: 500 x6
+- [P] 2026-12-21 `telegram` atraso repetido en 24 h — última corrida: 2026-12-21 00:00 UTC
 <!-- /AUTO:repair -->
