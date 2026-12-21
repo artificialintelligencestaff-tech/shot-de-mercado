@@ -1,6 +1,6 @@
 # Jupiter (JUP) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.22191 · mcap $736,085,725
-Detectado 22/11/2026 12:06 UTC · score 66 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.192827 · mcap $639,891,711
+Detectado 21/12/2026 00:10 UTC · score 58 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $44,328,534 |
-| Cambio 24 h / 7 d | 5.31233% / -14.8115% |
+| Volumen 24 h | $27,481,888 |
+| Cambio 24 h / 7 d | -4.84251% / -3.7791% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,15 +35,15 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Funding (contrarian en extremos) | -22.7% anualizado | +1.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | +0.021 log | +0.04 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | -0.131% | -0.13 | 20 | Hyperliquid |
-| Momentum 24 h | +5.31% | +0.27 | 30 | CoinGecko |
+| Funding (contrarian en extremos) | -18.9% anualizado | +1.00 | 25 | Hyperliquid |
+| Open interest que confirma (24 h) | -0.033 log | +0.07 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | -0.119% | -0.12 | 20 | Hyperliquid |
+| Momentum 24 h | -4.84% | -0.24 | 30 | CoinGecko |
 
-**Total: 66** (umbral 56, cobertura 1.00)
+**Total: 58** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/11/2026 12:06 UTC.
+- < 48 h desde 21/12/2026 00:10 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
