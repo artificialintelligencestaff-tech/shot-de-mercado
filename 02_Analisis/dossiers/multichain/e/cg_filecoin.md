@@ -1,6 +1,6 @@
 # Filecoin (FIL) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.87418 · mcap $733,529,798
-Detectado 01/11/2026 21:07 UTC · score 60 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.432975 · mcap $372,322,746
+Detectado 22/12/2026 10:01 UTC · score 64 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $56,935,209 |
-| Cambio 24 h / 7 d | 0.89048% / -5.9256% |
+| Volumen 24 h | $34,814,927 |
+| Cambio 24 h / 7 d | -1.45987% / 16.9138% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 1.82 | +1.00 | 30 | DefiLlama overview/fees |
+| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 2.50 | +1.00 | 30 | DefiLlama overview/fees |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
-| Dilución FDV/mcap | 2.33 | -0.77 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | -0.07 pp | -0.01 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +2.61 pp | +0.13 | 15 | CoinGecko |
+| Dilución FDV/mcap | 2.27 | -0.75 | 20 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | -0.76 pp | -0.15 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +13.77 pp | +0.69 | 15 | CoinGecko |
 
-**Total: 60** (umbral 56, cobertura 0.80)
+**Total: 64** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 01/11/2026 21:07 UTC.
+- < 48 h desde 22/12/2026 10:01 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
