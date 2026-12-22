@@ -1,6 +1,6 @@
 # Extended (XTEN) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.177315 · mcap $53,195,142
-Detectado 18/12/2026 23:50 UTC · score 72 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.166806 · mcap $50,042,480
+Detectado 22/12/2026 17:27 UTC · score 61 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $3,492,635 |
-| Cambio 24 h / 7 d | 15.75318% / 23.4704% |
+| Volumen 24 h | $2,698,518 |
+| Cambio 24 h / 7 d | 0.77444% / 25.307% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -36,14 +36,14 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
 | Funding (contrarian en extremos) | +11.0% anualizado | +0.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | +0.145 log | +0.29 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | +0.644% | +0.64 | 20 | Hyperliquid |
-| Momentum 24 h | +15.75% | +0.79 | 30 | CoinGecko |
+| Open interest que confirma (24 h) | +0.057 log | +0.11 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | +0.857% | +0.86 | 20 | Hyperliquid |
+| Momentum 24 h | +0.77% | +0.04 | 30 | CoinGecko |
 
-**Total: 72** (umbral 56, cobertura 1.00)
+**Total: 61** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 18/12/2026 23:50 UTC.
+- < 48 h desde 22/12/2026 17:27 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
