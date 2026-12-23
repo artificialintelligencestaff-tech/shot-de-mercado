@@ -24,7 +24,6 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-22 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-22 20:48 UTC
-- [P] 2026-12-22 `x_influencers` fuente caída 24 h (P-13: reemplazar) — onchainlens: 404 x5
-- [P] 2026-12-23 `rss` atraso repetido en 24 h — última corrida: 2026-12-22 22:56 UTC
+- [P] 2026-12-22 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-23 01:16 UTC
+- [P] 2026-12-23 `rss` atraso repetido en 24 h — última corrida: 2026-12-23 03:15 UTC
 <!-- /AUTO:repair -->
