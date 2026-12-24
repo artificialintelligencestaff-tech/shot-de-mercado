@@ -24,6 +24,7 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-23 `rss` atraso repetido en 24 h — última corrida: 2026-12-23 17:35 UTC
-- [P] 2026-12-23 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 3 corridas sin ítems
+- [P] 2026-12-23 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 4 corridas sin ítems
+- [P] 2026-12-24 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-23 00:42 UTC
+- [P] 2026-12-24 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-23 21:41 UTC
 <!-- /AUTO:repair -->
