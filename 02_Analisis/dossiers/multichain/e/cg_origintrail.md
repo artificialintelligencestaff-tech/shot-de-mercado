@@ -1,6 +1,6 @@
 # OriginTrail (TRAC) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.216452 · mcap $96,813,189
-Detectado 16/12/2026 04:02 UTC · score 73 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.237348 · mcap $106,159,431
+Detectado 25/12/2026 08:09 UTC · score 70 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $20,119,409 |
-| Cambio 24 h / 7 d | -0.48868% / 7.5518% |
+| Volumen 24 h | $11,378,975 |
+| Cambio 24 h / 7 d | 11.70181% / 15.7554% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.2078 vs mediana 0.0457 | +1.00 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.1072 vs mediana 0.0334 | +1.00 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.12 | -0.10 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.00 pp | +0.00 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +11.11 pp | +0.56 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | -1.77 pp | -0.35 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +13.40 pp | +0.67 | 15 | CoinGecko |
 
-**Total: 73** (umbral 56, cobertura 0.80)
+**Total: 70** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 16/12/2026 04:02 UTC.
+- < 48 h desde 25/12/2026 08:09 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
