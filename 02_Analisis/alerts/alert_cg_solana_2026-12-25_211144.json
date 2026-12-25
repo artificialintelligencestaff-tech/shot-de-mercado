@@ -1,0 +1,84 @@
+{
+  "key": "cg:solana",
+  "group": "h",
+  "group_rule": "1: blue chip",
+  "scoring_version": "mc-h-0.3",
+  "score": 71,
+  "confidence": 1.0,
+  "reasons": [
+    "Retorno 24 h / σ GARCH: +1.39% / σ 3.23% = z +0.43 → s=+0.21 (w 30)",
+    "Bollinger(20,2) con squeeze: ancho en percentil 0.30 · precio dentro de bandas → s=+0.00 (w 20)",
+    "Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia]: -12.9% anualizado → s=+1.00 (w 20)",
+    "Fear & Greed (contrarian en extremos): 15 → s=+1.00 (w 15)",
+    "Tendencia (MA20 ± ATR14): precio 60.89 · MA20 58.54 · ATR 3.21 → s=+0.00 (w 15)",
+    "Energía M = 1: DVOL (Deribit) sin colectar"
+  ],
+  "components": [
+    {
+      "name": "Retorno 24 h / σ GARCH",
+      "s": 0.2134,
+      "w": 30,
+      "value": "+1.39% / σ 3.23% = z +0.43",
+      "source": "Binance klines + CoinGecko"
+    },
+    {
+      "name": "Bollinger(20,2) con squeeze",
+      "s": 0,
+      "w": 20,
+      "value": "ancho en percentil 0.30 · precio dentro de bandas",
+      "source": "Binance klines"
+    },
+    {
+      "name": "Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia]",
+      "s": 1.0,
+      "w": 20,
+      "value": "-12.9% anualizado",
+      "source": "Hyperliquid"
+    },
+    {
+      "name": "Fear & Greed (contrarian en extremos)",
+      "s": 1.0,
+      "w": 15,
+      "value": "15",
+      "source": "alternative.me"
+    },
+    {
+      "name": "Tendencia (MA20 ± ATR14)",
+      "s": 0,
+      "w": 15,
+      "value": "precio 60.89 · MA20 58.54 · ATR 3.21",
+      "source": "Binance klines"
+    }
+  ],
+  "event": "tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1))",
+  "threshold": 56,
+  "emittable": true,
+  "status_reason": "emitible",
+  "extra": {
+    "garch": {
+      "alpha": 0.12,
+      "beta": 0.7,
+      "omega": 0.000203,
+      "sigma_long": 0.033604,
+      "sigma_last": 0.031833,
+      "sigma_next": 0.032285,
+      "loglik": 1065.553471,
+      "n": 365
+    },
+    "barrier_pct": 9.132
+  },
+  "symbol": "SOL",
+  "name": "Solana",
+  "chain": "solana",
+  "cg_id": "solana",
+  "address": null,
+  "price_usd": 60.89,
+  "mcap_usd": 36327182157.0,
+  "volume_24h_usd": 2110091095.0,
+  "liquidity_usd": null,
+  "change_24h": 1.38729,
+  "change_7d": 5.397,
+  "pool_address": null,
+  "pool_created_at": null,
+  "category": "layer-1"
+}

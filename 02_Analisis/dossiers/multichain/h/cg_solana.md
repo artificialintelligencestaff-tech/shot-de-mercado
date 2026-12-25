@@ -1,6 +1,6 @@
 # Solana (SOL) — dossier multi-chain
-🎴 Grupo h (1: blue chip) · chain solana · precio $61.71 · mcap $36,809,912,786
-Detectado 22/12/2026 22:30 UTC · score 72 (scoring mc-h-0.3, cobertura 1.00)
+🎴 Grupo h (1: blue chip) · chain solana · precio $60.89 · mcap $36,327,182,157
+Detectado 25/12/2026 21:11 UTC · score 71 (scoring mc-h-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | solana |
 | Categoría | layer-1 |
-| Volumen 24 h | $2,897,198,181 |
-| Cambio 24 h / 7 d | 6.85963% / 9.3823% |
+| Volumen 24 h | $2,110,091,095 |
+| Cambio 24 h / 7 d | 1.38729% / 5.397% |
 
 ## 🔬 Método
 - Evento medido: tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1)).
@@ -35,18 +35,18 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Retorno 24 h / σ GARCH | +6.86% / σ 3.14% = z +2.11 | +1.00 | 30 | Binance klines + CoinGecko |
-| Bollinger(20,2) con squeeze | ancho en percentil 0.74 · precio dentro de bandas | +0.00 | 20 | Binance klines |
-| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | +11.0% anualizado | +0.00 | 20 | Hyperliquid |
-| Fear & Greed (contrarian en extremos) | 12 | +1.00 | 15 | alternative.me |
-| Tendencia (MA20 ± ATR14) | precio 61.71 · MA20 58.68 · ATR 3.19 | +0.00 | 15 | Binance klines |
+| Retorno 24 h / σ GARCH | +1.39% / σ 3.23% = z +0.43 | +0.21 | 30 | Binance klines + CoinGecko |
+| Bollinger(20,2) con squeeze | ancho en percentil 0.30 · precio dentro de bandas | +0.00 | 20 | Binance klines |
+| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | -12.9% anualizado | +1.00 | 20 | Hyperliquid |
+| Fear & Greed (contrarian en extremos) | 15 | +1.00 | 15 | alternative.me |
+| Tendencia (MA20 ± ATR14) | precio 60.89 · MA20 58.54 · ATR 3.21 | +0.00 | 15 | Binance klines |
 
-- GARCH(1,1): α=0.12, β=0.7, σ próximo día 3.14% · barreras ±2σ₄₈ = ±8.89%
+- GARCH(1,1): α=0.12, β=0.7, σ próximo día 3.23% · barreras ±2σ₄₈ = ±9.13%
 
-**Total: 72** (umbral 56, cobertura 1.00)
+**Total: 71** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/12/2026 22:30 UTC.
+- < 48 h desde 25/12/2026 21:11 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114

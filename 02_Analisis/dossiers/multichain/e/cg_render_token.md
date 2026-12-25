@@ -1,6 +1,6 @@
 # Render (RENDER) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.99721 · mcap $554,668,931
-Detectado 22/12/2026 03:04 UTC · score 71 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $1.043 · mcap $580,106,660
+Detectado 25/12/2026 21:11 UTC · score 66 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $16,973,304 |
-| Cambio 24 h / 7 d | -3.99659% / 1.551% |
+| Volumen 24 h | $14,912,853 |
+| Cambio 24 h / 7 d | -0.06204% / -1.5622% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 1.83 | +1.00 | 30 | DefiLlama overview/fees |
+| Crecimiento de ingresos de red (fees 7d vs 30d) | ρ 1.58 | +0.91 | 30 | DefiLlama overview/fees |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.01 | -0.01 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +1.22 pp | +0.24 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +0.06 pp | +0.00 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | -0.40 pp | -0.08 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | -1.24 pp | -0.06 | 15 | CoinGecko |
 
-**Total: 71** (umbral 56, cobertura 0.80)
+**Total: 66** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/12/2026 03:04 UTC.
+- < 48 h desde 25/12/2026 21:11 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
