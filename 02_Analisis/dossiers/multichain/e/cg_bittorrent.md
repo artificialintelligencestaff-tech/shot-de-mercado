@@ -1,6 +1,6 @@
 # BitTorrent (BTT) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $3.79238e-07 · mcap $367,242,438
-Detectado 14/12/2026 11:04 UTC · score 69 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $3.95081e-07 · mcap $382,586,271
+Detectado 25/12/2026 15:53 UTC · score 69 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $18,893,098 |
-| Cambio 24 h / 7 d | 1.25948% / 33.201% |
+| Volumen 24 h | $42,853,958 |
+| Cambio 24 h / 7 d | -0.2493% / 6.3881% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0514 vs mediana 0.0285 | +0.54 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.1120 vs mediana 0.0348 | +1.00 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.00 | +0.00 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.00 pp | +0.00 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +36.47 pp | +1.00 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | -0.57 pp | -0.11 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +3.66 pp | +0.18 | 15 | CoinGecko |
 
 **Total: 69** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 14/12/2026 11:04 UTC.
+- < 48 h desde 25/12/2026 15:53 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114

@@ -1,6 +1,6 @@
 # Convex Finance (CVX) — dossier multi-chain
-🎴 Grupo c (7: categoría governance) · chain n/d · precio $1.16 · mcap $108,481,800
-Detectado 01/12/2026 05:27 UTC · score 60 (scoring mc-c-0.3, cobertura 1.00)
+🎴 Grupo c (7: categoría governance) · chain n/d · precio $0.896728 · mcap $83,570,180
+Detectado 25/12/2026 15:53 UTC · score 67 (scoring mc-c-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | governance |
-| Volumen 24 h | $6,906,548 |
-| Cambio 24 h / 7 d | 5.76247% / 1.9111% |
+| Volumen 24 h | $2,825,187 |
+| Cambio 24 h / 7 d | -1.74272% / 5.572% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Crecimiento de fees (7d vs 30d) | ρ 1.06 | +0.12 | 25 | DefiLlama overview/fees |
-| Valuación mcap/TVL | 0.28 | +0.92 | 20 | CoinGecko + DefiLlama |
+| Crecimiento de fees (7d vs 30d) | ρ 1.30 | +0.53 | 25 | DefiLlama overview/fees |
+| Valuación mcap/TVL | 0.27 | +0.95 | 20 | CoinGecko + DefiLlama |
 | Evento de gobernanza (Snapshot) | 0 propuestas activas, ninguna de fees/emisiones en 48 h | +0.00 | 20 | Snapshot GraphQL |
 | Dilución FDV/mcap | 1.07 | -0.06 | 15 | CoinGecko |
-| Momentum vs categoría (7d) | +0.00 pp | +0.00 | 20 | CoinGecko |
+| Momentum vs categoría (7d) | +1.89 pp | +0.09 | 20 | CoinGecko |
 
-**Total: 60** (umbral 56, cobertura 1.00)
+**Total: 67** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 01/12/2026 05:27 UTC.
+- < 48 h desde 25/12/2026 15:53 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
