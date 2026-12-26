@@ -24,8 +24,11 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-26 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-26 14:52 UTC
 - [P] 2026-12-26 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-25 10:53 UTC
-- [P] 2026-12-26 `rss` atraso repetido en 24 h — última corrida: 2026-12-26 15:38 UTC
-- [P] 2026-12-26 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 5 corridas sin ítems
+- [P] 2026-12-26 `rss` atraso repetido en 24 h — última corrida: 2026-12-26 19:43 UTC
+- [P] 2026-12-26 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 6 corridas sin ítems
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ai_9684xtpa: 500 x6
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 404 x6
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 500 x6
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x6
 <!-- /AUTO:repair -->
