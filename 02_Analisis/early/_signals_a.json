@@ -1,6 +1,6 @@
 {
  "version": "116-0.4",
- "generated_at": "2026-12-26T20:41:07+00:00",
+ "generated_at": "2026-12-26T23:43:04+00:00",
  "lib": "early-0.2",
  "signals": {
   "cg:starknet": {
@@ -16,14 +16,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: +0.06 (bid $123,531 · ask $108,765)",
-     "imbalance": 0.0636
+     "detail": "bid/ask ±2%: +0.00 (bid $114,752 · ask $114,424)",
+     "imbalance": 0.0014
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z +1.1 con OI -3.8%"
+     "detail": "funding z -1.7 con OI -3.4%"
     },
     {
      "name": "fear_greed_extreme",
@@ -39,19 +39,26 @@
   },
   "cg:zcash": {
    "version": "early-0.2",
-   "bonus": 0,
-   "raw": 0.25,
+   "bonus": 1,
+   "raw": 1.04,
    "cap": 8,
    "active": [
+    "orderbook_imbalance",
     "fear_greed_extreme"
    ],
    "signals": [
     {
      "name": "orderbook_imbalance",
+     "s": 0.2618,
+     "points": 0.79,
+     "detail": "bid/ask ±2%: +0.24 (bid $66,347 · ask $40,525)",
+     "imbalance": 0.2416
+    },
+    {
+     "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.04 (bid $34,368 · ask $37,071)",
-     "imbalance": -0.0378
+     "detail": "funding z +0.2 con OI -1.4%"
     },
     {
      "name": "fear_greed_extreme",
@@ -61,6 +68,7 @@
     }
    ],
    "reasons": [
+    "orderbook_imbalance: bid/ask ±2%: +0.24 (bid $66,347 · ask $40,525) → +0.79",
     "fear_greed_extreme: Fear & Greed 15 → +0.25"
    ],
    "book_source": "hyperliquid"
@@ -88,26 +96,26 @@
   },
   "cg:solana": {
    "version": "early-0.2",
-   "bonus": 1,
-   "raw": 1.43,
+   "bonus": 0,
+   "raw": 0.96,
    "cap": 8,
    "active": [
-    "orderbook_imbalance",
+    "funding_squeeze",
     "fear_greed_extreme"
    ],
    "signals": [
     {
      "name": "orderbook_imbalance",
-     "s": 0.3947,
-     "points": 1.18,
-     "detail": "bid/ask ±2%: +0.29 (bid $258,766 · ask $142,994)",
-     "imbalance": 0.2882
+     "s": 0.0,
+     "points": 0.0,
+     "detail": "bid/ask ±2%: -0.03 (bid $249,586 · ask $266,220)",
+     "imbalance": -0.0322
     },
     {
      "name": "funding_squeeze",
-     "s": 0.0,
-     "points": 0.0,
-     "detail": "funding z +0.3 con OI -0.5%"
+     "s": 0.3538,
+     "points": 0.71,
+     "detail": "funding z -2.0 · OI +1.5%"
     },
     {
      "name": "fear_greed_extreme",
@@ -117,7 +125,7 @@
     }
    ],
    "reasons": [
-    "orderbook_imbalance: bid/ask ±2%: +0.29 (bid $258,766 · ask $142,994) → +1.18",
+    "funding_squeeze: funding z -2.0 · OI +1.5% → +0.71",
     "fear_greed_extreme: Fear & Greed 15 → +0.25"
    ],
    "book_source": "hyperliquid"
@@ -135,8 +143,8 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.34 (bid $2,885,831 · ask $5,833,904)",
-     "imbalance": -0.3381
+     "detail": "bid/ask ±2%: -0.18 (bid $3,063,270 · ask $4,442,421)",
+     "imbalance": -0.1837
     },
     {
      "name": "fear_greed_extreme",
@@ -152,10 +160,11 @@
   },
   "cg:ethereum": {
    "version": "early-0.2",
-   "bonus": 0,
-   "raw": 0.25,
+   "bonus": 1,
+   "raw": 1.03,
    "cap": 8,
    "active": [
+    "funding_squeeze",
     "fear_greed_extreme"
    ],
    "signals": [
@@ -163,14 +172,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.10 (bid $6,205,870 · ask $7,592,014)",
-     "imbalance": -0.1005
+     "detail": "bid/ask ±2%: -0.28 (bid $6,835,161 · ask $12,271,489)",
+     "imbalance": -0.2845
     },
     {
      "name": "funding_squeeze",
-     "s": 0.0,
-     "points": 0.0,
-     "detail": "funding z -0.1 · OI +1.0%"
+     "s": 0.3914,
+     "points": 0.78,
+     "detail": "funding z -2.1 · OI +0.3%"
     },
     {
      "name": "fear_greed_extreme",
@@ -180,6 +189,7 @@
     }
    ],
    "reasons": [
+    "funding_squeeze: funding z -2.1 · OI +0.3% → +0.78",
     "fear_greed_extreme: Fear & Greed 15 → +0.25"
    ],
    "book_source": "hyperliquid"
@@ -218,8 +228,8 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: +0.08 (bid $24,227 · ask $20,767)",
-     "imbalance": 0.0769
+     "detail": "bid/ask ±2%: -0.17 (bid $18,423 · ask $26,223)",
+     "imbalance": -0.1747
     },
     {
      "name": "fear_greed_extreme",
@@ -246,7 +256,7 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.01 (bid $31,177 · ask $31,812)",
+     "detail": "bid/ask ±2%: -0.01 (bid $31,161 · ask $31,796)",
      "imbalance": -0.0101
     },
     {
@@ -295,14 +305,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.03 (bid $67,856 · ask $71,955)",
-     "imbalance": -0.0293
+     "detail": "bid/ask ±2%: -0.54 (bid $38,589 · ask $127,501)",
+     "imbalance": -0.5353
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z +0.8 con OI -0.7%"
+     "detail": "funding z +0.8 con OI -1.4%"
     },
     {
      "name": "fear_greed_extreme",
@@ -350,8 +360,8 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.03 (bid $29,335 · ask $31,029)",
-     "imbalance": -0.0281
+     "detail": "bid/ask ±2%: +0.13 (bid $29,917 · ask $23,039)",
+     "imbalance": 0.1299
     },
     {
      "name": "fear_greed_extreme",
@@ -367,25 +377,26 @@
   },
   "cg:monero": {
    "version": "early-0.2",
-   "bonus": 0,
-   "raw": 0.25,
+   "bonus": 1,
+   "raw": 1.1,
    "cap": 8,
    "active": [
+    "orderbook_imbalance",
     "fear_greed_extreme"
    ],
    "signals": [
     {
      "name": "orderbook_imbalance",
-     "s": 0.0,
-     "points": 0.0,
-     "detail": "bid/ask ±2%: -0.12 (bid $14,327 · ask $18,111)",
-     "imbalance": -0.1167
+     "s": 0.2819,
+     "points": 0.85,
+     "detail": "bid/ask ±2%: +0.25 (bid $26,002 · ask $15,646)",
+     "imbalance": 0.2486
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z -1.2 con OI -0.7%"
+     "detail": "funding z +0.5 con OI -1.1%"
     },
     {
      "name": "fear_greed_extreme",
@@ -395,6 +406,7 @@
     }
    ],
    "reasons": [
+    "orderbook_imbalance: bid/ask ±2%: +0.25 (bid $26,002 · ask $15,646) → +0.85",
     "fear_greed_extreme: Fear & Greed 15 → +0.25"
    ],
    "book_source": "hyperliquid"
@@ -433,14 +445,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: +0.01 (bid $134,122 · ask $132,207)",
-     "imbalance": 0.0072
+     "detail": "bid/ask ±2%: -0.16 (bid $81,462 · ask $111,371)",
+     "imbalance": -0.1551
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z +1.5 · OI +0.6%"
+     "detail": "funding z +1.1 · OI +0.6%"
     },
     {
      "name": "fear_greed_extreme",
@@ -509,14 +521,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: +0.10 (bid $72,063 · ask $58,744)",
-     "imbalance": 0.1018
+     "detail": "bid/ask ±2%: -0.15 (bid $37,135 · ask $50,008)",
+     "imbalance": -0.1477
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z -1.3 · OI +1.1%"
+     "detail": "funding z -1.2 con OI -1.8%"
     },
     {
      "name": "fear_greed_extreme",
@@ -585,8 +597,8 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: -0.42 (bid $17,710 · ask $43,524)",
-     "imbalance": -0.4216
+     "detail": "bid/ask ±2%: -0.17 (bid $23,366 · ask $33,144)",
+     "imbalance": -0.173
     },
     {
      "name": "fear_greed_extreme",
@@ -613,14 +625,14 @@
      "name": "orderbook_imbalance",
      "s": 0.0,
      "points": 0.0,
-     "detail": "bid/ask ±2%: +0.11 (bid $46,897 · ask $37,660)",
-     "imbalance": 0.1092
+     "detail": "bid/ask ±2%: -0.07 (bid $31,501 · ask $36,304)",
+     "imbalance": -0.0708
     },
     {
      "name": "funding_squeeze",
      "s": 0.0,
      "points": 0.0,
-     "detail": "funding z +1.9 con OI -0.3%"
+     "detail": "funding z +1.1 · OI +0.1%"
     },
     {
      "name": "fear_greed_extreme",
