@@ -24,13 +24,17 @@
 <!-- AUTO:repair -->
 ## Reparaciones escaladas (automático: bot_self_repair)
 
-- [P] 2026-12-26 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-25 10:53 UTC
-- [P] 2026-12-26 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 12 corridas sin ítems
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ai_9684xtpa: 500 x10
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 404 x10
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 404 x10
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x10
-- [P] 2026-12-27 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bonkfun: 404 x9
-- [P] 2026-12-27 `rss` atraso repetido en 24 h — última corrida: 2026-12-28 00:56 UTC
-- [P] 2026-12-28 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-28 01:23 UTC
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ai_9684xtpa: 404 x11
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 500 x11
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 500 x11
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x11
+- [P] 2026-12-27 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bonkfun: 500 x10
+- [P] 2026-12-28 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-28 07:59 UTC
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binance: 500 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bybit_official: 500 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — embercn: 500 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — krakenfx: 500 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — lookonchain: 404 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — okx: 500 x7
+- [P] 2026-12-28 `x_influencers` fuente caída 24 h (P-13: reemplazar) — onchainlens: 500 x7
 <!-- /AUTO:repair -->
