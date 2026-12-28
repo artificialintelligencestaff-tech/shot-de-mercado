@@ -1,6 +1,6 @@
 # Solana (SOL) — dossier multi-chain
-🎴 Grupo h (1: blue chip) · chain solana · precio $60.89 · mcap $36,327,182,157
-Detectado 25/12/2026 21:11 UTC · score 71 (scoring mc-h-0.3, cobertura 1.00)
+🎴 Grupo h (1: blue chip) · chain solana · precio $59.57 · mcap $35,556,361,404
+Detectado 28/12/2026 03:20 UTC · score 67 (scoring mc-h-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | solana |
 | Categoría | layer-1 |
-| Volumen 24 h | $2,110,091,095 |
-| Cambio 24 h / 7 d | 1.38729% / 5.397% |
+| Volumen 24 h | $1,238,952,432 |
+| Cambio 24 h / 7 d | -0.33511% / 0.5023% |
 
 ## 🔬 Método
 - Evento medido: tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1)).
@@ -35,18 +35,18 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Retorno 24 h / σ GARCH | +1.39% / σ 3.23% = z +0.43 | +0.21 | 30 | Binance klines + CoinGecko |
+| Retorno 24 h / σ GARCH | -0.34% / σ 2.91% = z -0.12 | -0.06 | 30 | Binance klines + CoinGecko |
 | Bollinger(20,2) con squeeze | ancho en percentil 0.30 · precio dentro de bandas | +0.00 | 20 | Binance klines |
-| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | -12.9% anualizado | +1.00 | 20 | Hyperliquid |
-| Fear & Greed (contrarian en extremos) | 15 | +1.00 | 15 | alternative.me |
-| Tendencia (MA20 ± ATR14) | precio 60.89 · MA20 58.54 · ATR 3.21 | +0.00 | 15 | Binance klines |
+| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | -10.8% anualizado | +1.00 | 20 | Hyperliquid |
+| Fear & Greed (contrarian en extremos) | 13 | +1.00 | 15 | alternative.me |
+| Tendencia (MA20 ± ATR14) | precio 59.57 · MA20 58.52 · ATR 3.22 | +0.00 | 15 | Binance klines |
 
-- GARCH(1,1): α=0.12, β=0.7, σ próximo día 3.23% · barreras ±2σ₄₈ = ±9.13%
+- GARCH(1,1): α=0.12, β=0.7, σ próximo día 2.91% · barreras ±2σ₄₈ = ±8.23%
 
-**Total: 71** (umbral 56, cobertura 1.00)
+**Total: 67** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 25/12/2026 21:11 UTC.
+- < 48 h desde 28/12/2026 03:20 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
