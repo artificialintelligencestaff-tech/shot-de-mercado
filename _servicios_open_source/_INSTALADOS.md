@@ -25,12 +25,11 @@
 ## Reparaciones escaladas (automático: bot_self_repair)
 
 - [P] 2026-12-26 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-25 10:53 UTC
-- [P] 2026-12-26 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 10 corridas sin ítems
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ai_9684xtpa: 500 x8
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 404 x8
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 404 x8
-- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x8
-- [P] 2026-12-27 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-27 16:36 UTC
-- [P] 2026-12-27 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bonkfun: 404 x7
-- [P] 2026-12-27 `rss` atraso repetido en 24 h — última corrida: 2026-12-27 16:43 UTC
+- [P] 2026-12-26 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 11 corridas sin ítems
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — ai_9684xtpa: 500 x9
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — binancewallet: 500 x9
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — coinbase: 404 x9
+- [P] 2026-12-26 `x_influencers` fuente caída 24 h (P-13: reemplazar) — pumpfun: 500 x9
+- [P] 2026-12-27 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bonkfun: 404 x8
+- [P] 2026-12-27 `rss` atraso repetido en 24 h — última corrida: 2026-12-27 21:01 UTC
 <!-- /AUTO:repair -->
