@@ -13,12 +13,12 @@
 |---|---|---|---|
 | `forums` | diseño | — | —/— |
 | `github` | diseño | — | —/— |
-| `rss` | atrasado | 25 | 11/11 |
+| `rss` | atrasado | 197 | 11/11 |
 | `telegram` | atrasado | 0 | 15/15 |
 | `telegram_b` | sin_datos | — | —/— |
 | `web` | diseño | — | —/— |
 | `x` | diseño | — | —/— |
-| `x_influencers` | atrasado | 96 | 33/50 |
+| `x_influencers` | ok | 1 | 2/50 |
 <!-- /AUTO:sources -->
 
 <!-- AUTO:repair -->
