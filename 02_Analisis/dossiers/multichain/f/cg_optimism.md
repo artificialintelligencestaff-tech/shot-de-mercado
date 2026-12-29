@@ -1,6 +1,6 @@
 # Optimism (OP) — dossier multi-chain
-🎴 Grupo f (6: L1/L2 o token nativo de una chain) · chain optimism · precio $0.065516 · mcap $150,083,192
-Detectado 25/12/2026 01:33 UTC · score 68 (scoring mc-f-0.3, cobertura 1.00)
+🎴 Grupo f (6: L1/L2 o token nativo de una chain) · chain optimism · precio $0.061148 · mcap $140,077,013
+Detectado 29/12/2026 20:34 UTC · score 59 (scoring mc-f-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | optimism |
 | Categoría | layer-2 |
-| Volumen 24 h | $24,985,435 |
-| Cambio 24 h / 7 d | 1.25919% / -1.2946% |
+| Volumen 24 h | $24,582,226 |
+| Cambio 24 h / 7 d | 2.44717% / 2.5735% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Momentum de TVL (g₇) | +0.0925 | +0.93 | 25 | DefiLlama historicalChainTvl |
-| Aceleración de TVL (a₇) | +0.1276 | +1.00 | 15 | DefiLlama historicalChainTvl |
-| Actividad DEX/TVL (ranking entre chains) | 0.038 · percentil 0.50 | +0.00 | 20 | DefiLlama overview/dexs |
-| Fees/TVL anualizado (ranking entre chains) | 19.09% · percentil 0.67 | +0.33 | 15 | DefiLlama overview/fees |
-| Momentum relativo vs ETH (7d) | -1.29% − ETH +4.61% = -5.91 pp | -0.30 | 25 | CoinGecko |
+| Momentum de TVL (g₇) | +0.0589 | +0.59 | 25 | DefiLlama historicalChainTvl |
+| Aceleración de TVL (a₇) | +0.0032 | +0.06 | 15 | DefiLlama historicalChainTvl |
+| Actividad DEX/TVL (ranking entre chains) | 0.037 · percentil 0.50 | +0.00 | 20 | DefiLlama overview/dexs |
+| Fees/TVL anualizado (ranking entre chains) | 18.43% · percentil 0.67 | +0.33 | 15 | DefiLlama overview/fees |
+| Momentum relativo vs ETH (7d) | +2.57% − ETH +4.89% = -2.32 pp | -0.12 | 25 | CoinGecko |
 
-**Total: 68** (umbral 56, cobertura 1.00)
+**Total: 59** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 25/12/2026 01:33 UTC.
+- < 48 h desde 29/12/2026 20:34 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114

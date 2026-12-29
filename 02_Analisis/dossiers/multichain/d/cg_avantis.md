@@ -1,6 +1,6 @@
 # Veranta (AVNT) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.057245 · mcap $22,882,355
-Detectado 18/12/2026 02:50 UTC · score 67 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.04755494 · mcap $19,402,459
+Detectado 29/12/2026 20:34 UTC · score 58 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $18,296,281 |
-| Cambio 24 h / 7 d | 11.69126% / 7.6602% |
+| Volumen 24 h | $2,954,863 |
+| Cambio 24 h / 7 d | -3.54961% / -4.2084% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,15 +35,15 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Funding (contrarian en extremos) | -238.3% anualizado | +1.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | +0.025 log | +0.05 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | -0.499% | -0.50 | 20 | Hyperliquid |
-| Momentum 24 h | +11.69% | +0.58 | 30 | CoinGecko |
+| Funding (contrarian en extremos) | -154.5% anualizado | +1.00 | 25 | Hyperliquid |
+| Open interest que confirma (24 h) | -0.026 log | +0.05 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | -0.267% | -0.27 | 20 | Hyperliquid |
+| Momentum 24 h | -3.55% | -0.18 | 30 | CoinGecko |
 
-**Total: 67** (umbral 56, cobertura 1.00)
+**Total: 58** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 18/12/2026 02:50 UTC.
+- < 48 h desde 29/12/2026 20:34 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
