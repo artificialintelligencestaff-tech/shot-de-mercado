@@ -1,6 +1,6 @@
 # Ethereum (ETH) — dossier multi-chain
-🎴 Grupo h (1: blue chip) · chain ethereum · precio $1,572.12 · mcap $192,325,418,063
-Detectado 25/12/2026 08:09 UTC · score 70 (scoring mc-h-0.3, cobertura 1.00)
+🎴 Grupo h (1: blue chip) · chain ethereum · precio $1,549.13 · mcap $189,530,861,190
+Detectado 29/12/2026 12:45 UTC · score 60 (scoring mc-h-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | ethereum |
 | Categoría | layer-1 |
-| Volumen 24 h | $11,755,014,435 |
-| Cambio 24 h / 7 d | 1.95713% / 10.2983% |
+| Volumen 24 h | $6,529,267,555 |
+| Cambio 24 h / 7 d | 0.83774% / 5.6973% |
 
 ## 🔬 Método
 - Evento medido: tocar +2σ₄₈ antes de −2σ₄₈ (σ del GARCH(1,1)).
@@ -35,18 +35,18 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Retorno 24 h / σ GARCH | +1.96% / σ 3.15% = z +0.62 | +0.31 | 30 | Binance klines + CoinGecko |
-| Bollinger(20,2) con squeeze | ancho en percentil 0.57 · precio dentro de bandas | +0.00 | 20 | Binance klines |
-| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | +3.8% anualizado | +0.00 | 20 | Hyperliquid |
-| Fear & Greed (contrarian en extremos) | 15 | +1.00 | 15 | alternative.me |
-| Tendencia (MA20 ± ATR14) | precio 1,572.12 · MA20 1,476.02 · ATR 87.51 | +1.00 | 15 | Binance klines |
+| Retorno 24 h / σ GARCH | +0.84% / σ 2.89% = z +0.29 | +0.14 | 30 | Binance klines + CoinGecko |
+| Bollinger(20,2) con squeeze | ancho en percentil 0.60 · precio dentro de bandas | +0.00 | 20 | Binance klines |
+| Funding (contrarian en extremos) [H: umbral absoluto hasta tener historia] | +8.8% anualizado | +0.00 | 20 | Hyperliquid |
+| Fear & Greed (contrarian en extremos) | 12 | +1.00 | 15 | alternative.me |
+| Tendencia (MA20 ± ATR14) | precio 1,549.13 · MA20 1,500.28 · ATR 85.81 | +0.00 | 15 | Binance klines |
 
-- GARCH(1,1): α=0.08, β=0.7, σ próximo día 3.15% · barreras ±2σ₄₈ = ±8.90%
+- GARCH(1,1): α=0.08, β=0.7, σ próximo día 2.89% · barreras ±2σ₄₈ = ±8.16%
 
-**Total: 70** (umbral 56, cobertura 1.00)
+**Total: 60** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 25/12/2026 08:09 UTC.
+- < 48 h desde 29/12/2026 12:45 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114

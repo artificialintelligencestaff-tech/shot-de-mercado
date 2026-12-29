@@ -1,6 +1,6 @@
 # AIOZ Network (AIOZ) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.060528 · mcap $78,523,565
-Detectado 22/12/2026 03:04 UTC · score 77 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.057531 · mcap $74,889,292
+Detectado 29/12/2026 12:45 UTC · score 63 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $18,954,369 |
-| Cambio 24 h / 7 d | 10.64685% / 13.2487% |
+| Volumen 24 h | $7,479,509 |
+| Cambio 24 h / 7 d | 0.29885% / -6.4046% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.2414 vs mediana 0.0290 | +1.00 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0999 vs mediana 0.0408 | +0.81 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.00 | -0.00 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +1.22 pp | +0.24 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +11.76 pp | +0.59 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +0.06 pp | +0.01 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | -6.09 pp | -0.30 | 15 | CoinGecko |
 
-**Total: 77** (umbral 56, cobertura 0.80)
+**Total: 63** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 22/12/2026 03:04 UTC.
+- < 48 h desde 29/12/2026 12:45 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
