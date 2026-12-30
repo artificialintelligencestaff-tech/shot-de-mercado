@@ -39,4 +39,10 @@
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x9
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — hyperliquidx: 500 x9
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — zachxbt: 500 x9
+- [P] 2026-12-30 `rss` atraso repetido en 24 h — última corrida: 2026-12-30 03:45 UTC
+- [P] 2026-12-30 `telegram` atraso repetido en 24 h — última corrida: 2026-12-30 06:37 UTC
+- [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 404 x6
+- [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x6
+- [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — peckshieldalert: 404 x5
+- [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 404 x6
 <!-- /AUTO:repair -->
