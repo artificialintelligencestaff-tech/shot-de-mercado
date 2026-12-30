@@ -1,6 +1,6 @@
 # Bittensor (TAO) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $180.55 · mcap $2,118,298,092
-Detectado 28/12/2026 03:20 UTC · score 73 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $163.78 · mcap $1,921,652,060
+Detectado 30/12/2026 08:40 UTC · score 69 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | layer-1 |
-| Volumen 24 h | $116,612,816 |
-| Cambio 24 h / 7 d | -1.81377% / 7.022% |
+| Volumen 24 h | $248,419,695 |
+| Cambio 24 h / 7 d | -7.56851% / 1.0428% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0551 vs mediana 0.0192 | +0.96 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.1293 vs mediana 0.0222 | +1.00 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
 | Dilución FDV/mcap | 1.00 | +0.00 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.25 pp | +0.05 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +9.03 pp | +0.45 | 15 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +0.00 pp | +0.00 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +0.78 pp | +0.04 | 15 | CoinGecko |
 
-**Total: 73** (umbral 56, cobertura 0.80)
+**Total: 69** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 28/12/2026 03:20 UTC.
+- < 48 h desde 30/12/2026 08:40 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
