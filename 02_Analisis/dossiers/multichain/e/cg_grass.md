@@ -1,6 +1,6 @@
 # Grass (GRASS) — dossier multi-chain
-🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.70157 · mcap $489,954,652
-Detectado 25/10/2026 12:16 UTC · score 61 (scoring mc-e-0.3, cobertura 0.80)
+🎴 Grupo e (5: categoría DePIN) · chain n/d · precio $0.336496 · mcap $250,985,898
+Detectado 30/12/2026 01:39 UTC · score 76 (scoring mc-e-0.3, cobertura 0.80)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | depin |
-| Volumen 24 h | $28,404,449 |
-| Cambio 24 h / 7 d | 8.96188% / 7.8154% |
+| Volumen 24 h | $21,869,911 |
+| Cambio 24 h / 7 d | 14.48054% / 6.0336% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,16 +35,16 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): K
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0580 vs mediana 0.0356 | +0.44 | 30 | CoinGecko |
+| Actividad (vol/mcap vs categoría) [H: proxy de ingresos de red] | 0.0871 vs mediana 0.0317 | +0.92 | 30 | CoinGecko |
 | Divergencia ingresos vs precio | n/d | n/d | 20 | DefiLlama fees (sin colectar) |
-| Dilución FDV/mcap | 1.43 | -0.33 | 20 | CoinGecko |
-| Momentum de la categoría (24 h vs mediana de las 7) | +0.41 pp | +0.08 | 15 | CoinGecko coins/categories |
-| Momentum vs categoría (7d) | +12.78 pp | +0.64 | 15 | CoinGecko |
+| Dilución FDV/mcap | 1.34 | -0.27 | 20 | CoinGecko |
+| Momentum de la categoría (24 h vs mediana de las 7) | +3.32 pp | +0.66 | 15 | CoinGecko coins/categories |
+| Momentum vs categoría (7d) | +11.70 pp | +0.58 | 15 | CoinGecko |
 
-**Total: 61** (umbral 56, cobertura 0.80)
+**Total: 76** (umbral 56, cobertura 0.80)
 
 ## ⏱️ Vigencia
-- < 48 h desde 25/10/2026 12:16 UTC.
+- < 48 h desde 30/12/2026 01:39 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114

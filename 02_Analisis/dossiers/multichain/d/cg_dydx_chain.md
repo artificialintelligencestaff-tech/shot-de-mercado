@@ -1,6 +1,6 @@
 # dYdX (DYDX) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.14437 · mcap $122,131,721
-Detectado 12/10/2026 04:04 UTC · score 56 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $0.052924 · mcap $44,778,871
+Detectado 30/12/2026 01:39 UTC · score 61 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $2,411,584 |
-| Cambio 24 h / 7 d | 5.64865% / -2.1672% |
+| Volumen 24 h | $1,264,339 |
+| Cambio 24 h / 7 d | 1.29521% / -3.5748% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,15 +35,15 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): B
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Funding (contrarian en extremos) | +11.0% anualizado | +0.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | +0.024 log | +0.05 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | +0.069% | +0.07 | 20 | Hyperliquid |
-| Momentum 24 h | +5.65% | +0.28 | 30 | CoinGecko |
+| Funding (contrarian en extremos) | -37.1% anualizado | +1.00 | 25 | Hyperliquid |
+| Open interest que confirma (24 h) | -0.005 log | -0.01 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | -0.189% | -0.19 | 20 | Hyperliquid |
+| Momentum 24 h | +1.30% | +0.06 | 30 | CoinGecko |
 
-**Total: 56** (umbral 56, cobertura 1.00)
+**Total: 61** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 12/10/2026 04:04 UTC.
+- < 48 h desde 30/12/2026 01:39 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
