@@ -1,6 +1,6 @@
 # Lighter (LIT) — dossier multi-chain
-🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $2.86 · mcap $715,333,626
-Detectado 15/11/2026 18:43 UTC · score 63 (scoring mc-d-0.3, cobertura 1.00)
+🎴 Grupo d (3: categoría de sintéticos / perps) · chain n/d · precio $2.5 · mcap $626,222,863
+Detectado 30/12/2026 22:33 UTC · score 59 (scoring mc-d-0.3, cobertura 1.00)
 Ventana de la señal: < 48 h desde la detección.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -24,8 +24,8 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 | Contrato | n/d |
 | Chain | n/d |
 | Categoría | decentralized-perpetuals |
-| Volumen 24 h | $82,931,228 |
-| Cambio 24 h / 7 d | -0.36443% / -10.1861% |
+| Volumen 24 h | $61,638,457 |
+| Cambio 24 h / 7 d | 11.37729% / 6.3221% |
 
 ## 🔬 Método
 - Evento medido: +20% antes de −15% en 48 h.
@@ -35,15 +35,15 @@ Ruta por exchange centralizado (par confirmado en CoinGecko para este activo): C
 ## 🎯 Fundamento
 | Componente | Valor | sᵢ | wᵢ | Fuente |
 |---|---|---|---|---|
-| Funding (contrarian en extremos) | -15.6% anualizado | +1.00 | 25 | Hyperliquid |
-| Open interest que confirma (24 h) | -0.084 log | +0.17 | 25 | Hyperliquid (historial de _perps.json) |
-| Basis (mark − oráculo) [H: signo a medir] | -0.088% | -0.09 | 20 | Hyperliquid |
-| Momentum 24 h | -0.36% | -0.02 | 30 | CoinGecko |
+| Funding (contrarian en extremos) | +11.0% anualizado | +0.00 | 25 | Hyperliquid |
+| Open interest que confirma (24 h) | +0.021 log | +0.04 | 25 | Hyperliquid (historial de _perps.json) |
+| Basis (mark − oráculo) [H: signo a medir] | +0.013% | +0.01 | 20 | Hyperliquid |
+| Momentum 24 h | +11.38% | +0.57 | 30 | CoinGecko |
 
-**Total: 63** (umbral 56, cobertura 1.00)
+**Total: 59** (umbral 56, cobertura 1.00)
 
 ## ⏱️ Vigencia
-- < 48 h desde 15/11/2026 18:43 UTC.
+- < 48 h desde 30/12/2026 22:33 UTC.
 
 ## 📚 Fuentes
 - CoinGecko / GeckoTerminal / DefiLlama vía script_114
