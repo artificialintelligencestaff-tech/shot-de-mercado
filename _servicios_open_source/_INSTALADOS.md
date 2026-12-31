@@ -39,11 +39,11 @@
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x10
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — hyperliquidx: 500 x10
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — zachxbt: 404 x10
-- [P] 2026-12-30 `rss` atraso repetido en 24 h — última corrida: 2026-12-30 11:45 UTC
-- [P] 2026-12-30 `telegram` atraso repetido en 24 h — última corrida: 2026-12-30 14:41 UTC
 - [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — arkham: 404 x7
 - [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bubblemaps: 500 x7
 - [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — peckshieldalert: 404 x6
 - [P] 2026-12-30 `x_influencers` fuente caída 24 h (P-13: reemplazar) — whale_alert: 404 x7
-- [P] 2026-12-30 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-30 11:47 UTC
+- [P] 2026-12-30 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-30 19:26 UTC
+- [P] 2026-12-31 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-29 08:46 UTC
+- [P] 2026-12-31 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 5 corridas sin ítems
 <!-- /AUTO:repair -->
