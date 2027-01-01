@@ -26,9 +26,9 @@
 
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x13
 - [P] 2026-12-31 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-29 08:46 UTC
-- [P] 2026-12-31 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 9 corridas sin ítems
+- [P] 2026-12-31 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 11 corridas sin ítems
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mexc: 404 x7
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solana: 404 x7
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — metadaoproject: 404 x7
-- [P] 2026-12-31 `x_influencers` atraso repetido en 24 h — última corrida: 2026-12-31 21:32 UTC
+- [P] 2027-01-01 `rss` atraso repetido en 24 h — última corrida: 2027-01-01 10:15 UTC
 <!-- /AUTO:repair -->
