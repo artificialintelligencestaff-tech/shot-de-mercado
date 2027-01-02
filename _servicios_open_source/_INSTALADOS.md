@@ -26,10 +26,15 @@
 
 - [P] 2026-12-29 `x_influencers` fuente caída 24 h (P-13: reemplazar) — cz_binance: 404 x14
 - [P] 2026-12-31 `telegram` sin ítems hace más de 24 h — último ítem: 2026-12-29 08:46 UTC
-- [P] 2026-12-31 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 12 corridas sin ítems
+- [P] 2026-12-31 `telegram` vacío con todas las fuentes OK (¿cambió el formato?) — 13 corridas sin ítems
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — mexc: 404 x8
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solana: 404 x8
 - [P] 2026-12-31 `x_influencers` fuente caída 24 h (P-13: reemplazar) — metadaoproject: 404 x8
-- [P] 2027-01-01 `rss` atraso repetido en 24 h — última corrida: 2027-01-01 18:21 UTC
-- [P] 2027-01-01 `x_influencers` atraso repetido en 24 h — última corrida: 2027-01-01 17:42 UTC
+- [P] 2027-01-01 `rss` atraso repetido en 24 h — última corrida: 2027-01-01 23:56 UTC
+- [P] 2027-01-01 `x_influencers` atraso repetido en 24 h — última corrida: 2027-01-01 22:53 UTC
+- [P] 2027-01-02 `x_influencers` fuente caída 24 h (P-13: reemplazar) — bitget: 404 x5
+- [P] 2027-01-02 `x_influencers` fuente caída 24 h (P-13: reemplazar) — legiondotcc: 404 x5
+- [P] 2027-01-02 `x_influencers` fuente caída 24 h (P-13: reemplazar) — meteoraag: 500 x5
+- [P] 2027-01-02 `x_influencers` fuente caída 24 h (P-13: reemplazar) — muststopmurad: 404 x5
+- [P] 2027-01-02 `x_influencers` fuente caída 24 h (P-13: reemplazar) — solanafloor: 404 x5
 <!-- /AUTO:repair -->
